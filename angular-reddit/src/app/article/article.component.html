@@ -1,0 +1,10 @@
+<div class="article-card">
+  <div class="votes">{{ article.votes }}</div>
+  <div class="meta">
+    <a class="title" [href]="article.link" target="_blank" rel="noopener">{{ article.title }}</a>
+  </div>
+  <div class="controls">
+    <button class="up" (click)="article.voteUp()" aria-label="Upvote">▲</button>
+    <button class="down" (click)="article.voteDown()" aria-label="Downvote">▼</button>
+  </div>
+</div>

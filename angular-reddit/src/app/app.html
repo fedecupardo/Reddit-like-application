@@ -1,0 +1,25 @@
+<main class="app-root">
+  <div class="container">
+    <h1>angular-reddit (esercitazione)</h1>
+
+    <section class="post-form">
+      <h2>Inserisci un nuovo articolo</h2>
+      <form class="form-row">
+        <label for="title">Titolo</label>
+        <input id="title" #newtitle type="text" placeholder="Titolo articolo" />
+
+        <label for="link">Link</label>
+        <input id="link" #newlink type="text" placeholder="https://..." />
+
+        <button class="add" (click)="addArticle(newtitle, newlink)">Aggiungi</button>
+      </form>
+    </section>
+
+    <section class="articles">
+      <h2>Articoli</h2>
+      <div class="list">
+        <app-article *ngFor="let article of sortedArticles" [article]="article"></app-article>
+      </div>
+    </section>
+  </div>
+</main>

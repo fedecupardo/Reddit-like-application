@@ -1,0 +1,34 @@
+.article-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  background: #fff;
+}
+.votes {
+  font-weight: 700;
+  width: 40px;
+  text-align: center;
+  color: #333;
+}
+.meta {
+  flex: 1 1 auto;
+}
+.title {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 600;
+}
+.controls button {
+  border: 1px solid #ddd;
+  background: #fafafa;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.controls button:hover {
+  background: #f0f0f0;
+}
